@@ -1,5 +1,8 @@
 # FORM-20726: Affirmative Resolution of Problem 7 in M. M. Popov (2020)
 
+[![unsolved-science PR #4887](https://img.shields.io/badge/unsolved--science-PR%20%234887-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4887)
+[![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](PopovProblem7.lean)
+
 This directory contains a complete affirmative resolution of **Problem 7** from:
 
 > M. M. Popov, On two long standing open problems on $L\sb p$-spaces, Carpathian Mathematical Publications **12** (1) (2020), 229–241. DOI: `10.15330/cmp.12.1.229-241`.
