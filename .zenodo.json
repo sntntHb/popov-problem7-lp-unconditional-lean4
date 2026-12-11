@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20726: Affirmative Resolution of Problem 7 in M. M. Popov (2020)",
+  "description": "Lean 4 (v4.36.0) affirmative resolution of M. M. Popov (2020) Problem 7: unconditional basis of L_p[0,1]^2 with unc(f_n) = unc((f_n) U (g_n)) for all 1 < p < infinity",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

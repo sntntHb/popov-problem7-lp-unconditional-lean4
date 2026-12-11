@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "FORM-20726: Affirmative Resolution of Problem 7 in M. M. Popov (2020)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/popov-problem7-lp-unconditional-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"

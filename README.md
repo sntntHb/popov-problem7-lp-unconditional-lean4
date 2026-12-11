@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4887](https://img.shields.io/badge/unsolved--science-PR%20%234887-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4887)
 [![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](PopovProblem7.lean)
+[![Verify Lean 4](https://github.com/sntntHb/popov-problem7-lp-unconditional-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/popov-problem7-lp-unconditional-lean4/actions/workflows/verify.yml)
 
 This directory contains a complete affirmative resolution of **Problem 7** from:
 
